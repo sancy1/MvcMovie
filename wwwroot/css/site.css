@@ -1,0 +1,137 @@
+/* html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* General page spacing */
+body {
+    background-color: #f8f9fa;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Headings */
+h1 {
+    margin-bottom: 1rem;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Form styling */
+form input,
+form select,
+form textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+form .btn {
+    padding: 8px 16px;
+    font-weight: 500;
+}
+
+/* Table improvements */
+.table {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.table th {
+    background-color: #343a40;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.9rem;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* Action buttons */
+.table a {
+    margin-right: 6px;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.table a:hover {
+    opacity: 0.85;
+}
+
+/* Specific button styles */
+a[asp-action="Edit"] {
+    background-color: #0d6efd;
+    color: white;
+}
+
+a[asp-action="Details"] {
+    background-color: #198754;
+    color: white;
+}
+
+a[asp-action="Delete"] {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Alerts */
+.alert {
+    font-weight: 500;
+    margin-top: 1rem;
+    border-radius: 6px;
+}

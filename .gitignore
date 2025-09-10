@@ -1,0 +1,62 @@
+
+
+# Visual Studio / .NET
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build directories
+bin/
+obj/
+bin
+obj
+
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
+MvcMovie.db
+
+# Entity Framework Migrations (if you want to exclude generated migrations, otherwise keep them)
+# Data/Migrations/
+
+# IIS / launch settings
+Properties/launchSettings.json
+
+# Rider
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ASP.NET temporary files
+wwwroot/lib/
+
+# ASP.NET User Secrets (if used)
+secrets.json
+
+# Log files
+*.log
+
+# Coverage / Test Results
+TestResults/
+*.coverage
+*.coveragexml
+*.trx
+
+# Others
+*.vsix
+*.cache
+*.pdb
+*.mdb
